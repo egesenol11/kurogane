@@ -2,7 +2,7 @@
 
 ![Kurogane](gorsel/kapak.png)
 
-**[⬇ İndir / Download: Kurogane v0.5 (Windows, 61 MB)](https://github.com/egesenol11/kurogane/releases/download/v0.5/Kurogane-v0.5-windows.zip)**
+**[⬇ İndir / Download: Kurogane v0.5 (Windows, 61 MB)](https://github.com/egesenol11/kurogane/raw/indirme/Kurogane-v0.5-windows.zip)**
 
 itch.io: https://egesenol11.itch.io/kurogane
 
